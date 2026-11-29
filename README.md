@@ -110,6 +110,7 @@ No participant responses, recordings, contact details or device-log exports are 
 | [`source/sensor`](source/sensor) | Motion model, brushing progress and sensor firmware |
 | [`makecode_projects`](makecode_projects) | Editable `.mkcd` projects for Microsoft MakeCode |
 | [`firmware`](firmware) | Ready-to-flash `.hex` files for the three devices |
+| [`hardware`](hardware) | Print-ready STL for the final V4 toothbrush-mounted sensor carrier |
 | [`docs/TECHNICAL_GUIDE.md`](docs/TECHNICAL_GUIDE.md) | Hardware, controls, installation and verification details |
 | [`docs/assets`](docs/assets) | Prototype and system documentation images |
 | [`MANIFEST.json`](MANIFEST.json) | Device mapping, versions, dependencies and firmware hashes |
