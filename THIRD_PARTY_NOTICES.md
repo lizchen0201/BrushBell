@@ -29,6 +29,9 @@ The exported sensor project contains the runtime used to execute the generated m
 
 The exported third-party extension sources are preserved in [`source/sensor/_packaged-extensions.json`](source/sensor/_packaged-extensions.json) so the final firmware artifact remains inspectable and reproducible. Copyright notices and SPDX identifiers embedded in those sources remain in effect.
 
-## Project licensing status
+## BrushBell's own licences
 
-Public availability of this repository does not by itself grant permission to reuse original BrushBell material. A separate license for the original project has not yet been selected. Contact the author before redistributing or adapting original project content.
+Original BrushBell software and hardware are available under the path-based
+licences described in [`LICENSE.md`](LICENSE.md). Those grants do not override
+the terms of any third-party component listed above. Documentation and media
+remain all rights reserved unless a file states otherwise.

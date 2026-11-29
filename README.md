@@ -7,6 +7,7 @@
 [![Status: Research prototype](https://img.shields.io/badge/status-research%20prototype-177e89)](#research-scope)
 [![Platform: BBC micro:bit V2](https://img.shields.io/badge/platform-BBC%20micro%3Abit%20V2-f4c430)](#system-architecture)
 [![Code: MakeCode TypeScript](https://img.shields.io/badge/code-MakeCode%20TypeScript-3178c6)](#repository-map)
+[![Licence: mixed](https://img.shields.io/badge/licence-mixed-6f42c1)](LICENSE.md)
 
 **MSc Computer Science dissertation project · University of Bristol · 2026**<br>
 *BrushBell: Designing an Interactive Alarm Toothbrush for ADHD-friendly Routines* · Supervisor: Anne Roudaut
@@ -115,6 +116,7 @@ No participant responses, recordings, contact details or device-log exports are 
 | [`docs/assets`](docs/assets) | Prototype and system documentation images |
 | [`MANIFEST.json`](MANIFEST.json) | Device mapping, versions, dependencies and firmware hashes |
 | [`SHA256SUMS.txt`](SHA256SUMS.txt) | Integrity checks for the packaged code artifact |
+| [`LICENSE.md`](LICENSE.md) | Scope of the mixed software, hardware and documentation licences |
 
 ## Try the prototype
 
@@ -147,6 +149,17 @@ The generated classifier determines whether movement resembles the training exam
 
 Third-party MakeCode components retain their upstream terms. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). AI assistance used during prototype code and document preparation was disclosed in the dissertation; the prompts used to create the participant-guide artwork are preserved in [`docs/ai-prompts`](docs/ai-prompts) for transparency.
 
+## Licensing
+
+BrushBell uses path-based mixed licensing:
+
+- original software contributions in `source/`, `firmware/` and `makecode_projects/` are released under the **MIT License**;
+- hardware design files in `hardware/`, including the print-ready STL, are released under **CERN-OHL-P-2.0**;
+- the README, documentation, photographs, diagrams and participant guides are **all rights reserved**;
+- third-party components retain their upstream copyright and licence terms.
+
+See [`LICENSE.md`](LICENSE.md) for the exact scope and complete licence texts.
+
 ## Citation
 
 If you refer to the software artifact, please cite:
@@ -166,4 +179,4 @@ Research interests: human–computer interaction, tangible and embedded systems,
 
 ---
 
-Original BrushBell project material © 2026 Yishui Chen. No participant data is distributed with this artifact.
+Original BrushBell project material © 2026 Yishui Chen. See [`LICENSE.md`](LICENSE.md) for the mixed-licensing terms. No participant data is distributed with this artifact.
