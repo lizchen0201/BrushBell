@@ -1,0 +1,28 @@
+Use case: infographic-diagram.
+Create one new polished illustrated English quick guide for the BrushBell NIGHT routine. The attached image is STYLE AND LAYOUT REFERENCE ONLY: it is the existing morning participant guide, not the content to repeat. Match its clean white background, teal thin rounded card borders, charcoal typography, restrained lavender pause panel, flat adult editorial illustrations, and schematic black micro:bit devices with RED LED dots. A high-resolution portrait page, same 2:3 aspect ratio as the reference, five numbered horizontal cards top to bottom joined by downward arrows. Every word legible at print size, no clipping.
+Do NOT copy the morning instructions, research-session footer, or bedside morning alarm. The night flow starts with a gentle BATHROOM reminder and ends by returning to the BEDSIDE.
+Schematic micro:bit front view: A button on LEFT, B button on RIGHT, gold touch logo above central 5x5 LED grid. Use red LEDs for the check mark, stars, hearts, and crescent moon. Keep buttons attached to their clearly named locations. Do not invent a touchscreen or automatic toothbrush docking detection. The electric toothbrush switch is separate from button A.
+Use these exact texts:
+Title: "BrushBell"
+Subtitle: "Night routine · Quick guide"
+Intro: "A gentle reminder starts the routine."
+1 heading: "Go to the bathroom"
+1 text: "When the gentle reminder plays, go to the bathroom."
+1 second line: "Take your toothbrush with you."
+2 heading: "Start brushing"
+2 text: "Press A on the bathroom device."
+2 second line: "Switch on your toothbrush and begin."
+3 heading: "Look for the ✓"
+3 text: "Keep brushing until the check mark appears."
+4 heading: "Finish brushing"
+4 text: "Press B on the bathroom device."
+4 second line: "Watch the stars and hearts."
+5 heading: "Return to the bedside"
+5 text: "Press A on the bedside device."
+5 second line: "Look for the dim moon and listen for the soft closing sound."
+Pause panel heading: "Need a break?"
+Pause panel text: "Touch the gold logo on the bathroom device to pause."
+Pause panel second line: "Touch it again to resume."
+Footer: "The dim moon marks the end of the night routine."
+Illustrations: step1 adult walking toward bathroom/sink with toothbrush and a small music-note cue from bathroom device; step2 bathroom device with A highlighted plus powered toothbrush and sink; step3 adult brushing next to a red LED check-mark device; step4 bathroom device with B highlighted and red LED star/heart; step5 bedside table next to bed with device showing a dim red crescent moon, A highlighted in device callout. The pause panel points precisely at the gold logo.
+Constraints: exactly five numbered steps in this order; this is an instructional supplement, no claims about study participation or effectiveness, no ADHD claims, no QR code or URL, no marketing mascot, no reminder-mode comparison or numeric countdown, no A+B instruction, no morning alarm, no request to complete feedback form, do not mention researcher readiness. All text in English. Keep the whole page visible.

@@ -1,0 +1,40 @@
+Generation mode: built-in imagegen.
+
+Use case: infographic-diagram.
+Create one polished English participant instruction poster for the BrushBell user evaluation, depicting the implemented MORNING routine. A high-resolution portrait page, approximately A4 proportions, suitable both for printing and viewing in a Google Form. This is a practical illustrated quick guide, with exceptionally legible typography, generous whitespace, clean white background, dark charcoal text, restrained muted teal and lavender accents. Adult audience, friendly and calm, not childish. Crisp flat editorial illustrations, no photographs, no decorative mascot and no marketing claims.
+
+Layout: compact title at top; FIVE numbered horizontal cards stacked vertically in one unambiguous top-to-bottom flow, with small downward arrows connecting them; one separate pause panel near the bottom; brief footer. Each card has a large step number, a short bold heading, readable action text, and a simple relevant illustration. Use a bed pictogram for step 1, walking toward a sink carrying an electric toothbrush for step 2, bathroom sink plus toothbrush for step 3, brushing and a large dot-matrix check mark for step 4, and a bathroom device with highlighted B for step 5. Large button callouts A and B must be visually distinct from step numbers and must ALWAYS identify their device location. Use simple schematic micro:bit front views only where useful: A on the left, a 5x5 LED grid in the centre, B on the right, touch-sensitive gold logo above the grid. Do not invent a touch screen or physical toothbrush docking sensor. For the pause panel a small pointer shows the gold logo rather than either button. Keep all essential text large, including the pause instructions.
+
+Exact English text to reproduce, without additions:
+Title: "BrushBell"
+Subtitle: "Morning routine · Participant guide"
+Intro: "Start when the researcher is ready."
+
+Step 1 heading: "At the bedside"
+Step 1 text: "When the alarm sounds, press A on the bedside device."
+Step 1 second line: "Pick up your toothbrush."
+
+Step 2 heading: "Go to the bathroom"
+Step 2 text: "Take your toothbrush with you."
+
+Step 3 heading: "Start brushing"
+Step 3 text: "Press A on the bathroom device."
+Step 3 second line: "Switch on your toothbrush and begin."
+
+Step 4 heading: "Look for the ✓"
+Step 4 text: "Keep brushing until the check mark appears."
+
+Step 5 heading: "Finish"
+Step 5 text: "Press B on the bathroom device."
+
+Pause panel heading: "Need a break?"
+Pause panel text: "Touch the gold logo on the bathroom device to pause."
+Pause panel second line: "Touch it again to resume."
+
+Footer line 1: "Wait for the researcher before the next round."
+Footer line 2: "After the final round, complete the feedback form."
+
+Constraints: exactly 5 steps in this order. Buttons A and B do NOT turn on the electric toothbrush: pressing bathroom A and switching on the toothbrush are separate actions. The completion cue is a check mark, not a numeric countdown. Do not add an instruction to press A+B. Do not add an evening routine. Do not describe reminder variants, ADHD benefits, desired feelings, performance ratings or expected feedback. No QR code, invented URL, watermark or extra copy. Ensure every word is correctly spelled and the entire page is visible, not cropped.
+
+Final edit prompt:
+Edit this participant instruction poster with ONE narrowly scoped correction: in step 4, change the illuminated turquoise/green LED dots forming the check mark on the micro:bit display to the red LED color used by a real micro:bit. Preserve the check-mark shape. Keep all typography, exact text, instructions, five numbered steps, layout, illustrations, device button labels, other colors and dimensions unchanged. Do not add or remove any content.

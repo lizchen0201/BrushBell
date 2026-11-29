@@ -1,0 +1,23 @@
+{
+    "name": "Brush-Bear-Home-v3-BATH",
+    "description": "Home firmware: real ML brushing, morning and night music, 5-second counting grace.",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "datalogger": "*"
+    },
+    "files": [
+        "protocol.ts",
+        "bear_ui.ts",
+        "rtc.ts",
+        "bathroom_terminal.ts"
+    ],
+    "targetVersions": {
+        "branch": "stable9.0",
+        "tag": "v9.0.12",
+        "commits": "https://github.com/microsoft/pxt-microbit/commits/49d8b2a09658f4c68bdde0d80757f02138c5d913",
+        "target": "9.0.12",
+        "pxt": "13.0.9"
+    },
+    "preferredEditor": "tsprj"
+}

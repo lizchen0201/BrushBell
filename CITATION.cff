@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or refer to BrushBell, please cite this software artifact."
+title: "BrushBell: a tangible, cross-room system for supporting toothbrushing routines"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Yishui
+version: 1.0.0
+date-released: 2026-09-11
+url: "https://github.com/lizchen0201/BrushBell"
+repository-code: "https://github.com/lizchen0201/BrushBell"
+abstract: >-
+  BrushBell is a three-device BBC micro:bit research prototype linking a
+  bedside cue, a bathroom interaction, and motion-aware brushing feedback
+  into a connected morning and night toothbrushing routine.
+keywords:
+  - human-computer interaction
+  - tangible interaction
+  - embedded systems
+  - microbit
+  - activity recognition
+  - routine support
