@@ -14,11 +14,15 @@
 
 </div>
 
-![BrushBell final prototype: bedside terminal, toothbrush sensor and bathroom terminal](docs/assets/prototype-overview.jpeg)
-
-<!-- Demo video: add a line here once uploaded, e.g. ▶️ **Demo video:** [Watch on YouTube](https://...) -->
-
 BrushBell is a working research prototype that links a bedside cue, a bathroom interaction and motion-aware brushing feedback into one routine. It was designed with particular attention to difficulties associated with ADHD, such as delaying the start of a task and losing track after an interruption. It explores a simple HCI question: **how might tangible technology support not only remembering to brush, but also starting, moving between locations and continuing after an interruption?**
+
+<p align="center">
+  <a href="docs/assets/prototype-overview.jpeg">
+    <img src="docs/assets/prototype-overview.jpeg" alt="BrushBell final prototype: bedside terminal, toothbrush sensor and bathroom terminal" width="440">
+  </a>
+</p>
+
+<!-- Demo video: add a public demonstration link here when available. -->
 
 The final system uses three communicating BBC micro:bit V2 devices. A bedside terminal starts the routine, a bathroom terminal coordinates it, and a toothbrush-mounted sensor uses accelerometer-based activity recognition to track brushing progress. A virtual character, **Brush Bear**, provides playful visual and audio feedback.
 
@@ -84,7 +88,11 @@ The night sequence follows the same brushing interaction, then asks the user to 
 
 ## Brushing recognition
 
-![Four views of the toothbrush-mounted sensor in the final V4 carrier](docs/assets/toothbrush-sensor-four-views.jpg)
+<p align="center">
+  <a href="docs/assets/toothbrush-sensor-four-views.jpg">
+    <img src="docs/assets/toothbrush-sensor-four-views.jpg" alt="Four views of the toothbrush-mounted sensor in the final V4 carrier" width="560">
+  </a>
+</p>
 
 The sensor micro:bit sits in a custom 3D-printed carrier on the toothbrush handle. Both the carrier and the classifier were developed iteratively:
 
@@ -173,8 +181,9 @@ Citation metadata is also available in [`CITATION.cff`](CITATION.cff).
 
 ## Author
 
-**Yishui Chen**  
-MSc Computer Science, University of Bristol  
+**Yishui (Liz) Chen**<br>
+MSc Computer Science, University of Bristol<br>
+Email: [ji252541@bristol.ac.uk](mailto:ji252541@bristol.ac.uk) · [lizlichen0201@gmail.com](mailto:lizlichen0201@gmail.com)<br>
 Research interests: human–computer interaction, tangible and embedded systems, and technologies for everyday routines.
 
 ---
