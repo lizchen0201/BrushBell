@@ -183,7 +183,7 @@ Citation metadata is also available in [`CITATION.cff`](CITATION.cff).
 
 **Yishui (Liz) Chen**<br>
 MSc Computer Science, University of Bristol<br>
-Email: [ji252541@bristol.ac.uk](mailto:ji252541@bristol.ac.uk) · [lizlichen0201@gmail.com](mailto:lizlichen0201@gmail.com)<br>
+Email: [ji25241@bristol.ac.uk](mailto:ji25241@bristol.ac.uk) · [lizchen0201@gmail.com](mailto:lizchen0201@gmail.com)<br>
 Research interests: human–computer interaction, tangible and embedded systems, and technologies for everyday routines.
 
 ---
